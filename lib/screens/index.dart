@@ -1,0 +1,10 @@
+export 'onboarding_screen.dart';
+export 'login_screen.dart';
+export 'sign_up_screen.dart';
+export 'home_screen.dart';
+export 'dashboard_screen.dart';
+export 'add_patient_screen.dart';
+export 'patient_detail_screen.dart';
+export 'view_reports_screen.dart';
+export 'patient_history_screen.dart';
+export 'settings_screen.dart';

@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "134391983972",
+    "project_id": "icumonitorapp",
+    "storage_bucket": "icumonitorapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:134391983972:android:f9e8065ea73da24f2cd471",
+        "android_client_info": {
+          "package_name": "com.example.icu_monitor_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "134391983972-l66dj15ijk6jau022qjfm3lda1n0lqc2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyaMJ4ScMdALb7UfAiJSAGjAP8q2oWvuk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "134391983972-l66dj15ijk6jau022qjfm3lda1n0lqc2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:134391983972:android:705a530b5a042fb62cd471",
+        "android_client_info": {
+          "package_name": "com.example.remote_icu_monitor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "134391983972-l66dj15ijk6jau022qjfm3lda1n0lqc2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyaMJ4ScMdALb7UfAiJSAGjAP8q2oWvuk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "134391983972-l66dj15ijk6jau022qjfm3lda1n0lqc2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
